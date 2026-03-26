@@ -6,3 +6,7 @@ from django.http import HttpResponse
 
 def index(request):
     return HttpResponse("Hello World, You are at Blog index")
+
+
+def detail(request, post_id):
+    return HttpResponse(f"You are viewing post detail page. And the id is {post_id}")
